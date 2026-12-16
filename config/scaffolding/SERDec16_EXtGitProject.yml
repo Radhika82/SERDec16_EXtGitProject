@@ -7,6 +7,11 @@ packages:
   gitUrl: https://github.com/Radhika82
   gitUsername: Radhika82
   gitBranch: main
+- name: MultiplyPublicService
+  gitServerName: srcCtrl_shared_bitbucket_Arti
+  gitUrl: https://bitbucket.org/testartiibm
+  gitUsername: artikhare
+  gitBranch: master
 services:
 - serviceName: project.serdec16_extgit.integrations:DesSerTestFlow
   packages:
