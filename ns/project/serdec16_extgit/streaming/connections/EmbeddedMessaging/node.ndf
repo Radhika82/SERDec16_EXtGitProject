@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">streamingAccount</value>
+  <value name="node_nsName">project.serdec16_extgit.streaming.connections:EmbeddedMessaging</value>
+  <value name="node_pkg">SERDec16_EXtGitProject</value>
+  <value name="is_public">false</value>
+  <value name="assetId">SERDec16_EXtGitProject.project.serdec16_extgit.streaming.connections:EmbeddedMessaging</value>
+  <value name="connectionName">EmbeddedMessaging</value>
+  <value name="description">This is the default embedded messaging account</value>
+  <value name="providerURI">nhp://stage00-prod245692-um-0.int-prod245692.svc.cluster.local:9000/</value>
+  <value name="providerType">Universal Messaging</value>
+  <value name="clientId">EMeb93494eaf534377a9c2b1c0c95af311</value>
+  <value name="securityProtocol"></value>
+  <value name="keystoreAlias"></value>
+  <value name="keystoreKeyAlias"></value>
+  <value name="truststoreAlias"></value>
+  <value name="additionalProperties">streaming.connection.factory=embeddedMessaging</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Radhika.Warrier@ibm.com</value>
+    <value name="modifiedBy">Radhika.Warrier@ibm.com</value>
+    <value name="createdDate">2026-12-16T13:17:33.437409297Z</value>
+    <value name="lastModifiedDate">2026-12-16T13:17:33.437409297Z</value>
+  </record>
+</Values>
