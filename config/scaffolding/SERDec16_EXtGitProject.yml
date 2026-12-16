@@ -8,14 +8,25 @@ packages:
   gitUsername: Radhika82
   gitBranch: main
 - name: MultiplyPublicService
+  version: "6.0"
   gitServerName: srcCtrl_shared_bitbucket_Arti
   gitUrl: https://bitbucket.org/testartiibm
   gitUsername: artikhare
   gitBranch: master
+- name: ServicePackage
+  version: "1.0"
+  gitServerName: abhk
+  gitUrl: https://github.com/ak879753
+  gitUsername: ak879753
+  gitBranch: main
 services:
 - serviceName: project.serdec16_extgit.integrations:DesSerTestFlow
   packages:
   - name: SERDec16_EXtGitProject
+    version: "1.0"
+  - name: MultiplyPublicService
+    version: "6.0"
+  - name: ServicePackage
     version: "1.0"
 - serviceName: pub.flow:debugLog
   packages:
@@ -25,7 +36,15 @@ services:
   packages:
   - name: SERDec16_EXtGitProject
     version: "1.0"
+  - name: MultiplyPublicService
+    version: "6.0"
+  - name: ServicePackage
+    version: "1.0"
 - serviceName: project.serdec16_extgit.streaming.connections:EmbeddedStreaming
   packages:
   - name: SERDec16_EXtGitProject
+    version: "1.0"
+  - name: MultiplyPublicService
+    version: "6.0"
+  - name: ServicePackage
     version: "1.0"
