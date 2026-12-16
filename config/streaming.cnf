@@ -19,6 +19,22 @@ um.server.url=nhp://stage00-prod245692-um-0.int-prod245692.svc.cluster.local:900
         <value name="keystoreAlias"></value>
         <value name="keystoreKeyAlias"></value>
       </record>
+      <record javaclass="com.wm.data.ISMemDataImpl">
+        <value name="name">SERDec16_EXtGitProject_project.serdec16_extgit.streaming.connections:EmbeddedStreaming</value>
+        <value name="description">This is the default embedded streaming account</value>
+        <value name="package">SERDec16_EXtGitProject</value>
+        <value name="type">Embedded Streaming</value>
+        <value name="clientId">EMfb983e458a684ca7a14169e80bdafca3</value>
+        <value name="enabled">false</value>
+        <value name="other_properties">partition.assignment.strategy=org.apache.kafka.clients.consumer.CooperativeStickyAssignor
+heartbeat.interval.ms=10000</value>
+        <value name="dynamic_properties">embeddedkafka.base.url=https://prod245692.es.eem.apps.a-vir-r3.ems.ipaas.test.automation.ibm.com
+embeddedkafka.mcsp.token.url=https://placeholder.invalid/ems-token</value>
+        <value name="securityProtocol"></value>
+        <value name="truststoreAlias"></value>
+        <value name="keystoreAlias"></value>
+        <value name="keystoreKeyAlias"></value>
+      </record>
     </array>
   </record>
 </IDataXMLCoder>
