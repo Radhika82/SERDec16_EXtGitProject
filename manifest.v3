@@ -12,17 +12,18 @@
   <record name="requires" javaclass="com.wm.util.Values">
     <value name="MultiplyPublicService">6.0</value>
     <value name="ServicePackage">1.0</value>
+    <value name="JcPublicTools">5.0</value>
   </record>
   <null name="lazy_load_node_types"/>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">9</value>
+  <value name="build">10</value>
   <null name="description"/>
   <value name="created_date">16-12-2026 13:17:24 GMT</value>
   <null name="extendedProperties"/>
   <value name="target_server_version">12.1.0.0</value>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-12-16T14:52:04.455818048Z</value>
+  <value name="lastUpdated">2026-12-16T14:52:45.141491059Z</value>
   <value name="creator">Radhika Warrier</value>
 </Values>
