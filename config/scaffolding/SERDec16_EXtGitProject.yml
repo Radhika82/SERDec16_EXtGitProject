@@ -7,3 +7,20 @@ packages:
   gitUrl: https://github.com/Radhika82
   gitUsername: Radhika82
   gitBranch: main
+services:
+- serviceName: project.serdec16_extgit.integrations:DesSerTestFlow
+  packages:
+  - name: SERDec16_EXtGitProject
+    version: "1.0"
+- serviceName: pub.flow:debugLog
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1232
+- serviceName: project.serdec16_extgit.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: SERDec16_EXtGitProject
+    version: "1.0"
+- serviceName: project.serdec16_extgit.streaming.connections:EmbeddedStreaming
+  packages:
+  - name: SERDec16_EXtGitProject
+    version: "1.0"
